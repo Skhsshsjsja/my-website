@@ -1,0 +1,159 @@
+
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MathMento — Онлайн підготовка до НМТ</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="light">
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand">
+      <div class="logo">MathMento</div>
+      <div class="tag">Підготовка до НМТ з математики</div>
+    </div>
+    <nav class="main-nav" id="mainNav" aria-label="Головне меню">
+      <a href="#home" class="nav-link">Головна</a>
+      <a href="#about" class="nav-link">Про нас</a>
+      <a href="#programs" class="nav-link">Програми</a>
+      <a href="#teacher" class="nav-link">Викладач</a>
+      <a href="#reviews" class="nav-link">Відгуки</a>
+      <a href="#contacts" class="nav-link">Контакти</a>
+    </nav>
+    <div class="actions">
+      <button id="themeToggle" class="theme-toggle" aria-label="Перемкнути тему">🌙</button>
+      <a class="cta desktop-cta" href="https://t.me/lleerrkkaaaa" target="_blank" rel="noopener">✈️ Зв'язатися</a>
+      <button id="burger" class="burger" aria-label="Відкрити меню">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="home" class="hero section container animate">
+    <div class="hero-left">
+      <h1>MathMento — твій квиток до успішного НМТ</h1>
+      <p class="lead">Індивідуальні заняття з математики, зрозуміла подача, реальний прогрес.</p>
+      <div class="hero-cta">
+        <a href="#contacts" class="btn primary">Записатися на пробне</a>
+        <a href="#programs" class="btn ghost">Дізнатись програми</a>
+      </div>
+      <ul class="features">
+        <li>Індивідуальні плани</li>
+        <li>Онлайн заняття в зручний час</li>
+        <li>Підготовка до НМТ</li>
+      </ul>
+    </div>
+    <div class="hero-right">
+      <div class="profile-card">
+        <img src="valeria.png" alt="Валерія Пеньківська" class="avatar">
+        <div class="profile-info">
+          <h3>Валерія Пеньківська</h3>
+          <p class="meta">Репетитор з математики</p>
+          <div class="price">400 грн / год</div>
+          <div class="profile-actions">
+            <a class="btn contact" href="https://t.me/lleerrkkaaaa" target="_blank" rel="noopener">✈️ Зв'язатися</a>
+            <a class="btn outline" href="#contacts">Деталі</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section container animate hidden">
+    <div class="card-hero">
+      <h2>Про MathMento</h2>
+      <p>MathMento — сучасна платформа для підготовки до НМТ. Ми комбінуємо теорію з практичними задачами та індивідуальною роботою.</p>
+    </div>
+  </section>
+
+  <section id="programs" class="section container animate hidden">
+    <h2>Програми</h2>
+    <div class="program-cards">
+      <article class="card program-card">
+        <div class="icon-wrap"><svg viewBox="0 0 24 24" class="icon-card"><path fill="#6C5CE7" d="M12 2L2 7l10 5 10-5z"/></svg></div>
+        <h3>Курс НМТ (інтенсив)</h3>
+        <p class="muted">Теорія + практичні тести, розбір помилок.</p>
+        <a href="#contacts" class="btn-card">Детальніше</a>
+      </article>
+
+      <article class="card program-card">
+        <div class="icon-wrap"><svg viewBox="0 0 24 24" class="icon-card"><rect x="3" y="5" width="18" height="2" fill="#146CFF"></rect></svg></div>
+        <h3>Індивідуальні заняття</h3>
+        <p class="muted">Гнучкий графік, фокус на слабких темах.</p>
+        <a href="#contacts" class="btn-card">Детальніше</a>
+      </article>
+
+      <article class="card program-card">
+        <div class="icon-wrap"><svg viewBox="0 0 24 24" class="icon-card"><circle cx="12" cy="12" r="9" fill="#00C2A8"></circle></svg></div>
+        <h3>Підтримка</h3>
+        <p class="muted">Домашні завдання, проміжні тести та фідбек.</p>
+        <a href="#contacts" class="btn-card">Детальніше</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="teacher" class="section container animate hidden">
+    <h2>Про викладача</h2>
+    <div class="teacher-row">
+      <img src="valeria.png" class="teacher-avatar" alt="Валерія">
+      <div class="teacher-desc">
+        <h3>Валерія Пеньківська</h3>
+        <p>Досвід 6 років. Спеціалізація: підготовка до НМТ, профільна математика.</p>
+        <ul>
+          <li>Персональний план</li>
+          <li>Розбір типових задач</li>
+          <li>Контроль прогресу</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="section container animate hidden">
+    <h2>Відгуки</h2>
+    <div class="reviews-slider">
+      <div class="review">«Дякую Валерії — склав НМТ на високі бали!»</div>
+      <div class="review">«Заняття зрозумілі, прогрес вже через місяць.»</div>
+      <div class="review">«Рекомендую для тих, хто прагне результату.»</div>
+    </div>
+  </section>
+
+  <section id="contacts" class="section container animate hidden">
+    <h2>Контакти</h2>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <svg class="icon-small" viewBox="0 0 24 24"><path fill="#146CFF" d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.06-.24c1.12.37 2.33.57 3.57.57a1 1 0 011 1V20a1 1 0 01-1 1C10.07 21 3 13.93 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.24.2 2.45.57 3.57a1 1 0 01-.25 1.06l-2.2 2.2z"/></svg>
+        <h4>Телефон</h4>
+        <p><a href="tel:+380988925918">+380 98 892 59 18</a></p>
+      </div>
+      <div class="contact-card">
+        <svg class="icon-small" viewBox="0 0 24 24"><path fill="#6C5CE7" d="M20 4H4v16h16V4zM6 6h12v2H6V6z"/></svg>
+        <h4>Email</h4>
+        <p><a href="mailto:info@mathmento.com">info@mathmento.com</a></p>
+      </div>
+      <div class="contact-card">
+        <svg class="icon-small" viewBox="0 0 24 24"><path fill="#00C2A8" d="M12 2a10 10 0 100 20 10 10 0 000-20z"/></svg>
+        <h4>Telegram</h4>
+        <p><a href="https://t.me/lleerrkkaaaa" target="_blank">@lleerrkkaaaa</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<a href="https://t.me/lleerrkkaaaa" class="sticky-cta" target="_blank" rel="noopener">✈️ Записатись</a>
+<button id="toTop" class="to-top" title="Вгору">↑</button>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>© 2025 MathMento</div>
+    <div class="socials">
+      <a href="https://t.me/lleerrkkaaaa" aria-label="Telegram" target="_blank">TG</a>
+      <a href="mailto:info@mathmento.com" aria-label="Email">EM</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
